@@ -7,6 +7,7 @@
 - 🎁 [LingQ](https://www.lingq.com): learn by reading and listening to real content.
 - 🆓 [Forvo](https://forvo.com): hear native pronunciation of any word.
 - 🆓 [Language Reactor](https://www.languagereactor.com): dual subtitles on YouTube and Netflix.
+- 🎁 [Parle Français](https://getparle.app/app/): replay and record short French exchanges on iPhone or iPad. Four missions and the sound chart are free; the full app course needs a subscription.
 
 ## Speaking partners
 - 🎁 [Tandem](https://www.tandem.net) and [HelloTalk](https://www.hellotalk.com): free language exchange with native speakers.
